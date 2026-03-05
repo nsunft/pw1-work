@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+header h1 {
+    margin-top: 0;
+    padding-top: 20px; }
+
+header {
+    background-color: #FFE6EA;
+    margin-top: 0;
+    padding-bottom: 20px;
+    width: 100%;
+}
+
+.nav-link {
+    color: #FF8A9D;
+}
+
+.nav-link:hover {
+    color: #A3001B;
+
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgb(241, 185, 185);
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 24px rgba(203, 0, 20, 0.194);
+}
+
+.card-title {
+    color: #dc3545;
+}
+
+.card-body {
+    width: 300px;
+    height: 350px;
+}
+
+.trainern-img {
+    width:198px ;
+    height: 240px;
+}
+.trainers-img {
+    width: 203px;
+    height: 260px;
+}
+.membership-img {
+    width: 355px;
+    height: 350px;
+}
+
+.btn-primary {
+    width: 110px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+    color: #b02a37;
+    margin-top: 20px;
+}
+
+.container-fluid h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.table th {
+    background-color: #c73544;
+    color: white;
+}
+
+hr {
+    border-top: 2px solid #dc354652;
+}
